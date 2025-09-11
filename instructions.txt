@@ -1,0 +1,6 @@
+Create a new file named "cougarnet_id.txt" in your repository folder.
+Type your Cougarnet ID in this file and save it.
+  - Cougarnet ID is assigned to you by UH and is a combination of letters from your first, middle and last name such as "jsmith". It may include numbers in some cases.
+  - Cougarnet ID is NOT your Peoplesoft ID number.
+Commit your changes.
+Push/Sync your repository.
